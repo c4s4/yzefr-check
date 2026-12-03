@@ -41,6 +41,7 @@ type Header struct {
 	TOC        bool     `yaml:"toc"`
 	Weight     float64  `yaml:"weight"`
 	Containers bool     `yaml:"containers"`
+	Lang       string   `yaml:"lang" validate:"omitempty,oneof=fr en"`
 }
 
 func main() {
